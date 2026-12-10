@@ -517,7 +517,7 @@ a:hover {
         <div class="watermark">ADB调试工具箱</div>
         <h4>拓展工具</h4>
         <div class="adb-buttons">
-            <button class="btn adb-btn" onclick="sentry()">哨兵监控</button>
+            <button class="btn adb-btn" onclick="sentry()">红绿灯领航</button>
             <button class="btn adb-btn" onclick="hstrip()">小横条手势</button>
             <button class="btn adb-btn" onclick="ykpip()">易控PIP分屏</button>
             <button class="btn adb-btn" onclick="lyyk()">蓝牙遥控(本地下载)</button>
@@ -744,7 +744,7 @@ window.adbTransport = null;
 window.isConnecting = false;
 let deviceMonitoringInterval = null;
 
-// ========== 下载安装函数，侧边栏链接已经替换为 http://a14472357.a.328657.xyz/a14472357/cbl.apk ==========
+// ========== 下载安装函数，侧边栏链接已替换为 https://gj.qianxian.tech/apps/Sidebar_v1.0_patched.apk ==========
 const downloadToPhoneAndPush = async (appName, downloadUrl, savePath, backupUrl=null, pkg=null) => {
     if(!checkBrowserSupport()) return;
     if(!window.adbClient){
@@ -808,14 +808,14 @@ const downloadToPhoneAndPush = async (appName, downloadUrl, savePath, backupUrl=
 
 //软件一键安装函数
 const sfgj = ()=>downloadToPhoneAndPush("沙发管家","https://zero.shafa.com/file/pad_webwww/shafa_market/latest","/storage/emulated/0/Download/sfgj.apk","http://a14472357.a.328657.xyz/a14472357/sfgj4.9.54.apk","com.shafa.markethd");
-const yygj = ()=>downloadToPhoneAndPush("应用管家","https://file.vju.cc/%E5%BA%94%E7%94%A8%E7%AE%A1%E5%AE%B6/%E5%BA%94%E7%94%A8%E7%AE%A1%E5%AE%B6v1.9.0%281905%29%E5%85%AC%E7%AD%BE%E7%89%88.apk","/storage/emulated/0/Download/yygj.apk","https://dl-e.feejii.com/storage/files/2026/08/07/2/5108947512/17861145111851.gz?t=6a9c297f&rlimit=20&us=YcEEiH9S5D&sign=03866737133c1380f24986e03b258b24&download_name=yygj.apk","com.yunpan.appmanage");
-const sentry = ()=>downloadToPhoneAndPush("哨兵监控","http://a14472357.328657.xyz/a14472357/sbcamerav1.1.8.apk","/storage/emulated/0/Download/sentry.apk",null);
+const yygj = ()=>downloadToPhoneAndPush("应用管家","https://file.vju.cc/%E5%BA%94%E7%94%A8%E7%AE%A1%E5%AE%B6/%E5%BA%94%E7%94%A8%E7%AE%A1%E5%AE%B6v1.9.0%281905%29%E5%85%AC%E7%AD%BE%E7%89%88.apk","/storage/emulated/0/Download/yygj.apk","https://gj.qianxian.tech/apps/yygj_1.9.2_AOSP_Platform.apk","com.yunpan.appmanage");
+const sentry = ()=>downloadToPhoneAndPush("红绿灯领航","https://gj.qianxian.tech/apps/hld_v2.7.0.apk","/storage/emulated/0/Download/hld.apk",null);
 const hstrip = ()=>downloadToPhoneAndPush("小横条手势","http://a14472357.328657.xyz/a14472357/Gesture_1.6.4.apk","/storage/emulated/0/Download/Gesture.apk","http://a14472357.a.328657.xyz/a14472357/Gesture_1.6.4.apk","com.omarea.gesture");
 const ykpip = ()=>downloadToPhoneAndPush("易控车机PIP","http://a14472357.328657.xyz/a14472357/易控车机版V1.6.10_PIP.apk","/storage/emulated/0/Download/ykpip.apk",null);
 // ============已经替换新链接============
-const cdb = ()=>downloadToPhoneAndPush("侧边栏","http://a14472357.a.328657.xyz/a14472357/cbl.apk","/storage/emulated/0/Download/cdb.apk",null,"com.hzsoft.sidebar");
+const cdb = ()=>downloadToPhoneAndPush("侧边栏","https://gj.qianxian.tech/apps/Sidebar_v1.0_patched.apk","/storage/emulated/0/Download/cdb.apk",null,"com.hzsoft.sidebar");
 
-const bdui = ()=>downloadToPhoneAndPush("布丁UI","https://file.vju.cc/%E5%B8%83%E4%B8%81UI%E6%A1%8C%E9%9D%A2/%E5%B8%83%E4%B8%81UI2.2.7.apk","/storage/emulated/0/Download/bdui.apk","https://dl-e.feejii.com/storage/files/2026/09/04/3/5115293073/17885225616111.gz?t=6a9c2a64&rlimit=20&us=7b1SLKhokG&sign=764e28a41ab2624f6dda3e096a3cff68&download_name=bdUI_2.2.7.apk","com.sfcar.launcher");
+const bdui = ()=>downloadToPhoneAndPush("布丁UI","https://file.vju.cc/%E5%B8%83%E4%B8%81UI%E6%A1%8C%E9%9D%A2/%E5%B8%83%E4%B8%81UI2.2.7.apk","/storage/emulated/0/Download/bdui.apk","https://gj.qianxian.tech/apps/bdUI_2.2.7.apk","com.sfcar.launcher");
 const lyyk = ()=>{
     const a = document.createElement('a');
     a.href = "http://a14472357.328657.xyz/a14472357/lyyk2.0.9.apk";
